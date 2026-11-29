@@ -1,0 +1,9 @@
+ticker,date,close_return,split_nearby,splits_in_period
+BE,2024-11-15,0.592,False,{}
+CVNA,2022-08-05,0.401,False,{}
+CVNA,2022-12-07,-0.429,False,{}
+CVNA,2023-01-12,0.46,False,{}
+CVNA,2023-06-08,0.56,False,{}
+CVNA,2023-07-19,0.402,False,{}
+DXCM,2024-07-26,-0.407,False,{Timestamp('2022-06-13 00:00:00'): 4.0}
+GL,2024-04-11,-0.531,False,{}

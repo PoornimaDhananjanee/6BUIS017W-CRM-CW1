@@ -1,0 +1,9 @@
+{
+  "retrieval_date": "2026-11-29",
+  "observation_date": "2024-12-31",
+  "study_period": "2021-01-01 to 2025-01-01 (end exclusive)",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "yfinance": "0.2.66"
+}

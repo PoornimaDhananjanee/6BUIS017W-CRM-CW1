@@ -1,0 +1,14 @@
+check,value
+duplicate_dates,0
+nonpositive_adj_close,0
+nonpositive_close,0
+nonpositive_volume_before_exclusion,451
+shares_retained,486
+shares_excluded_short_history,9
+shares_excluded_volume_errors,3
+shares_no_high_volume_event,0
+common_share_set_size,486
+aligned_weekly_weeks,207
+rfm_window_sessions,60
+baseline_window_sessions,20
+observation_date,2024-12-31

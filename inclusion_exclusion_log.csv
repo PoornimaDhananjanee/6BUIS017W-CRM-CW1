@@ -1,0 +1,499 @@
+ticker,sector,missing_frac,status
+MMM,Industrials,0.0,retained
+AOS,Industrials,0.0,retained
+ABT,Health Care,0.0,retained
+ABBV,Health Care,0.0,retained
+ACN,Information Technology,0.0,retained
+ADBE,Information Technology,0.0,retained
+AMD,Information Technology,0.0,retained
+AES,Utilities,0.0,retained
+AFL,Financials,0.0,retained
+A,Health Care,0.0,retained
+APD,Materials,0.0,retained
+ABNB,Consumer Discretionary,0.0,retained
+AKAM,Information Technology,0.0,retained
+ALB,Materials,0.0,retained
+ARE,Real Estate,0.0,retained
+ALGN,Health Care,0.0,retained
+ALLE,Industrials,0.0,retained
+LNT,Utilities,0.0,retained
+ALL,Financials,0.0,retained
+GOOGL,Communication Services,0.0,retained
+GOOG,Communication Services,0.0,retained
+MO,Consumer Staples,0.0,retained
+AMZN,Consumer Discretionary,0.0,retained
+AMCR,Materials,0.0,retained
+AEE,Utilities,0.0,retained
+AEP,Utilities,0.0,retained
+AXP,Financials,0.0,retained
+AIG,Financials,0.0,retained
+AMT,Real Estate,0.0,retained
+AWK,Utilities,0.0,retained
+AMP,Financials,0.0,retained
+AME,Industrials,0.0,retained
+AMGN,Health Care,0.0,retained
+APH,Information Technology,0.0,retained
+ADI,Information Technology,0.0,retained
+AON,Financials,0.0,retained
+APA,Energy,0.0,retained
+APO,Financials,0.0,retained
+AAPL,Information Technology,0.0,retained
+AMAT,Information Technology,0.0,retained
+APP,Communication Services,0.06965174129353234,excluded_short_history
+APTV,Consumer Discretionary,0.0,retained
+ACGL,Financials,0.0,retained
+ADM,Consumer Staples,0.0,retained
+ARES,Financials,0.0,retained
+ANET,Information Technology,0.0,retained
+AJG,Financials,0.0,retained
+AIZ,Financials,0.0,retained
+T,Communication Services,0.0,retained
+ATO,Utilities,0.0,retained
+ADSK,Information Technology,0.0,retained
+ADP,Industrials,0.0,retained
+AZO,Consumer Discretionary,0.0,retained
+AVY,Materials,0.0,retained
+AXON,Industrials,0.0,retained
+BKR,Energy,0.0,retained
+BALL,Materials,0.0,retained
+BAC,Financials,0.0,retained
+BAX,Health Care,0.0,retained
+BDX,Health Care,0.0,retained
+BRK-B,Financials,0.0,retained
+BBY,Consumer Discretionary,0.0,retained
+TECH,Health Care,0.0,retained
+BIIB,Health Care,0.0,retained
+BLK,Financials,0.0,retained
+BX,Financials,0.0,retained
+XYZ,Financials,0.0,retained
+BE,Industrials,0.0,retained
+BNY,Financials,0.0,retained
+BA,Industrials,0.0,retained
+BKNG,Consumer Discretionary,0.0,retained
+BSX,Health Care,0.0,retained
+BMY,Health Care,0.0,retained
+AVGO,Information Technology,0.0,retained
+BR,Industrials,0.0,retained
+BRO,Financials,0.0,retained
+BF-B,Consumer Staples,0.0,retained
+BG,Consumer Staples,0.0,retained
+BXP,Real Estate,0.0,retained
+CHRW,Industrials,0.0,retained
+CDNS,Information Technology,0.0,retained
+CPT,Real Estate,0.0,retained
+COF,Financials,0.0,retained
+CAH,Health Care,0.0,retained
+CCL,Consumer Discretionary,0.0,retained
+CARR,Industrials,0.0,retained
+CVNA,Consumer Discretionary,0.0,retained
+CASY,Consumer Staples,0.0,retained
+CAT,Industrials,0.0,retained
+CBOE,Financials,0.0,retained
+CBRE,Real Estate,0.0,retained
+CDW,Information Technology,0.0,retained
+COR,Health Care,0.0,retained
+CNC,Health Care,0.0,retained
+CNP,Utilities,0.0,retained
+CF,Materials,0.0,retained
+CRL,Health Care,0.0,retained
+SCHW,Financials,0.0,retained
+CHTR,Communication Services,0.0,retained
+CVX,Energy,0.0,retained
+CMG,Consumer Discretionary,0.0,retained
+CB,Financials,0.0,retained
+CHD,Consumer Staples,0.0,retained
+CIEN,Information Technology,0.0,retained
+CI,Health Care,0.0,retained
+CINF,Financials,0.0,retained
+CTAS,Industrials,0.0,retained
+CSCO,Information Technology,0.0,retained
+C,Financials,0.0,retained
+CFG,Financials,0.0,retained
+CLX,Consumer Staples,0.0,retained
+CME,Financials,0.0,retained
+CMS,Utilities,0.0,retained
+KO,Consumer Staples,0.0,retained
+CTSH,Information Technology,0.0,retained
+COHR,Information Technology,0.0,retained
+COIN,Financials,0.06865671641791045,excluded_short_history
+CL,Consumer Staples,0.0,retained
+CMCSA,Communication Services,0.0,retained
+FIX,Industrials,0.0,retained
+COP,Energy,0.0,retained
+ED,Utilities,0.0,retained
+STZ,Consumer Staples,0.0,retained
+CEG,Utilities,0.26169154228855723,excluded_short_history
+COO,Health Care,0.0,retained
+CPRT,Industrials,0.0,retained
+GLW,Information Technology,0.0,retained
+CPAY,Financials,0.0,retained
+CSGP,Real Estate,0.0,retained
+COST,Consumer Staples,0.0,retained
+CRH,Materials,0.0,retained
+CRWD,Information Technology,0.0,retained
+CCI,Real Estate,0.0,retained
+CSX,Industrials,0.0,retained
+CMI,Industrials,0.0,retained
+CVS,Health Care,0.0,retained
+DHR,Health Care,0.0,retained
+DRI,Consumer Discretionary,0.0,retained
+DDOG,Information Technology,0.0,retained
+DVA,Health Care,0.0,retained
+DECK,Consumer Discretionary,0.0,retained
+DE,Industrials,0.0,retained
+DELL,Information Technology,0.0,retained
+DAL,Industrials,0.0,retained
+DVN,Energy,0.0,retained
+DXCM,Health Care,0.0,retained
+FANG,Energy,0.0,retained
+DLR,Real Estate,0.0,retained
+DG,Consumer Staples,0.0,retained
+DLTR,Consumer Staples,0.0,retained
+D,Utilities,0.0,retained
+DPZ,Consumer Discretionary,0.0,retained
+DASH,Consumer Discretionary,0.0,retained
+DOV,Industrials,0.0,retained
+DOW,Materials,0.0,retained
+DHI,Consumer Discretionary,0.0,retained
+DTE,Utilities,0.0,retained
+DUK,Utilities,0.0,retained
+DD,Industrials,0.0,retained
+ETN,Industrials,0.0,retained
+EBAY,Consumer Discretionary,0.0,retained
+ECHO,Communication Services,0.0,retained
+ECL,Materials,0.0,retained
+EIX,Utilities,0.0,retained
+EW,Health Care,0.0,retained
+ELV,Health Care,0.0,retained
+EME,Industrials,0.0,retained
+EMR,Industrials,0.0,retained
+ETR,Utilities,0.0,retained
+EOG,Energy,0.0,retained
+EQT,Energy,0.0,retained
+EFX,Industrials,0.0,retained
+EQIX,Real Estate,0.0,retained
+ERIE,Financials,0.0,retained
+ESS,Real Estate,0.0,retained
+EL,Consumer Staples,0.0,retained
+EG,Financials,0.0,retained
+EVRG,Utilities,0.0,retained
+P,Information Technology,0.0,retained
+ES,Utilities,0.0,retained
+EXC,Utilities,0.0,retained
+EXE,Energy,0.025870646766169153,excluded_volume_errors
+EXPE,Consumer Discretionary,0.0,retained
+EXPD,Industrials,0.0,retained
+EXR,Real Estate,0.0,retained
+XOM,Energy,0.0,retained
+FFIV,Information Technology,0.0,retained
+FDS,Financials,0.0,retained
+FICO,Information Technology,0.0,retained
+FAST,Industrials,0.0,retained
+FRT,Real Estate,0.0,retained
+FDX,Industrials,0.0,retained
+FERG,Industrials,0.0,excluded_volume_errors
+FIS,Financials,0.0,retained
+FITB,Financials,0.0,retained
+FSLR,Information Technology,0.0,retained
+FE,Utilities,0.0,retained
+FISV,Financials,0.0,retained
+FLEX,Information Technology,0.0,retained
+F,Consumer Discretionary,0.0,retained
+FTNT,Information Technology,0.0,retained
+FTV,Industrials,0.0,retained
+FOXA,Communication Services,0.0,retained
+FOX,Communication Services,0.0,retained
+BEN,Financials,0.0,retained
+FCX,Materials,0.0,retained
+GRMN,Consumer Discretionary,0.0,retained
+IT,Information Technology,0.0,retained
+GE,Industrials,0.0,retained
+GEHC,Health Care,0.48955223880597015,excluded_short_history
+GEV,Industrials,0.8079601990049752,excluded_short_history
+GEN,Information Technology,0.0,retained
+GNRC,Industrials,0.0,retained
+GD,Industrials,0.0,retained
+GIS,Consumer Staples,0.0,retained
+GM,Consumer Discretionary,0.0,retained
+GPC,Consumer Discretionary,0.0,retained
+GILD,Health Care,0.0,retained
+GPN,Financials,0.0,retained
+GL,Financials,0.0,retained
+GDDY,Information Technology,0.0,retained
+GS,Financials,0.0,retained
+HAL,Energy,0.0,retained
+HIG,Financials,0.0,retained
+HAS,Consumer Discretionary,0.0,retained
+HCA,Health Care,0.0,retained
+DOC,Real Estate,0.0,retained
+HSIC,Health Care,0.0,retained
+HSY,Consumer Staples,0.0,retained
+HPE,Information Technology,0.0,retained
+HLT,Consumer Discretionary,0.0,retained
+HD,Consumer Discretionary,0.0,retained
+HON,Industrials,0.0,retained
+HRL,Consumer Staples,0.0,retained
+HST,Real Estate,0.0,retained
+HWM,Industrials,0.0,retained
+HPQ,Information Technology,0.0,retained
+HUBB,Industrials,0.0,retained
+HUM,Health Care,0.0,retained
+HBAN,Financials,0.0,retained
+HII,Industrials,0.0,retained
+IBM,Information Technology,0.0,retained
+IEX,Industrials,0.0,retained
+IDXX,Health Care,0.0,retained
+ITW,Industrials,0.0,retained
+ILMN,Health Care,0.0,retained
+INCY,Health Care,0.0,retained
+IR,Industrials,0.0,retained
+PODD,Health Care,0.0,retained
+INTC,Information Technology,0.0,retained
+IBKR,Financials,0.0,retained
+ICE,Financials,0.0,retained
+IFF,Materials,0.0,retained
+IP,Materials,0.0,retained
+INTU,Information Technology,0.0,retained
+ISRG,Health Care,0.0,retained
+IVZ,Financials,0.0,retained
+INVH,Real Estate,0.0,retained
+IQV,Health Care,0.0,retained
+IRM,Real Estate,0.0,retained
+JBHT,Industrials,0.0,retained
+JBL,Information Technology,0.0,retained
+JKHY,Financials,0.0,retained
+J,Industrials,0.0,retained
+JNJ,Health Care,0.0,retained
+JCI,Industrials,0.0,retained
+JPM,Financials,0.0,retained
+KDP,Consumer Staples,0.0,retained
+KEY,Financials,0.0,retained
+KEYS,Information Technology,0.0,retained
+KMB,Consumer Staples,0.0,retained
+KIM,Real Estate,0.0,retained
+KMI,Energy,0.0,retained
+KKR,Financials,0.0,retained
+KLAC,Information Technology,0.0,retained
+KHC,Consumer Staples,0.0,retained
+KR,Consumer Staples,0.0,retained
+LHX,Industrials,0.0,retained
+LH,Health Care,0.0,retained
+LRCX,Information Technology,0.0,retained
+LVS,Consumer Discretionary,0.0,retained
+LDOS,Industrials,0.0,retained
+LEN,Consumer Discretionary,0.0,retained
+LII,Industrials,0.0,retained
+LLY,Health Care,0.0,retained
+LIN,Materials,0.0,retained
+LYV,Communication Services,0.0,retained
+LMT,Industrials,0.0,retained
+L,Financials,0.0,retained
+LOW,Consumer Discretionary,0.0,retained
+LULU,Consumer Discretionary,0.0,retained
+LITE,Information Technology,0.0,retained
+LYB,Materials,0.0,retained
+MTB,Financials,0.0,retained
+MPC,Energy,0.0,retained
+MAR,Consumer Discretionary,0.0,retained
+MRSH,Financials,0.0,retained
+MLM,Materials,0.0,retained
+MRVL,Information Technology,0.0,retained
+MAS,Industrials,0.0,retained
+MA,Financials,0.0,retained
+MKC,Consumer Staples,0.0,retained
+MCD,Consumer Discretionary,0.0,retained
+MCK,Health Care,0.0,retained
+MDT,Health Care,0.0,retained
+MRK,Health Care,0.0,retained
+META,Communication Services,0.0,retained
+MET,Financials,0.0,retained
+MTD,Health Care,0.0,retained
+MGM,Consumer Discretionary,0.0,retained
+MCHP,Information Technology,0.0,retained
+MU,Information Technology,0.0,retained
+MSFT,Information Technology,0.0,retained
+MAA,Real Estate,0.0,retained
+MRNA,Health Care,0.0,retained
+MDLZ,Consumer Staples,0.0,retained
+MPWR,Information Technology,0.0,retained
+MNST,Consumer Staples,0.0,retained
+MCO,Financials,0.0,retained
+MS,Financials,0.0,retained
+MOS,Materials,0.0,retained
+MSI,Information Technology,0.0,retained
+MSCI,Financials,0.0,retained
+NDAQ,Financials,0.0,retained
+NTAP,Information Technology,0.0,retained
+NFLX,Communication Services,0.0,retained
+NEM,Materials,0.0,retained
+NWSA,Communication Services,0.0,retained
+NWS,Communication Services,0.0,retained
+NEE,Utilities,0.0,retained
+NKE,Consumer Discretionary,0.0,retained
+NI,Utilities,0.0,retained
+NDSN,Industrials,0.0,retained
+NSC,Industrials,0.0,retained
+NTRS,Financials,0.0,retained
+NOC,Industrials,0.0,retained
+NCLH,Consumer Discretionary,0.0,retained
+NRG,Utilities,0.0,retained
+NUE,Materials,0.0,retained
+NVDA,Information Technology,0.0,retained
+NVR,Consumer Discretionary,0.0,retained
+NXPI,Information Technology,0.0,retained
+ORLY,Consumer Discretionary,0.0,retained
+OXY,Energy,0.0,retained
+OKTA,Information Technology,0.0,retained
+ODFL,Industrials,0.0,retained
+OMC,Communication Services,0.0,retained
+ON,Information Technology,0.0,retained
+OKE,Energy,0.0,retained
+ORCL,Information Technology,0.0,retained
+OTIS,Industrials,0.0,retained
+PCAR,Industrials,0.0,retained
+PKG,Materials,0.0,retained
+PLTR,Information Technology,0.0,retained
+PANW,Information Technology,0.0,retained
+PH,Industrials,0.0,retained
+PAYX,Industrials,0.0,retained
+PYPL,Financials,0.0,retained
+PNR,Industrials,0.0,retained
+PEP,Consumer Staples,0.0,retained
+PFE,Health Care,0.0,retained
+PCG,Utilities,0.0,retained
+PM,Consumer Staples,0.0,retained
+PSX,Energy,0.0,retained
+PNW,Utilities,0.0,retained
+PNC,Financials,0.0,retained
+PPG,Materials,0.0,retained
+PPL,Utilities,0.0,retained
+PFG,Financials,0.0,retained
+PG,Consumer Staples,0.0,retained
+PGR,Financials,0.0,retained
+PLD,Real Estate,0.0,retained
+PRU,Financials,0.0,retained
+PTC,Information Technology,0.0,retained
+PEG,Utilities,0.0,retained
+PSA,Real Estate,0.0,retained
+PHM,Consumer Discretionary,0.0,retained
+QCOM,Information Technology,0.0,retained
+PWR,Industrials,0.0,retained
+DGX,Health Care,0.0,retained
+RL,Consumer Discretionary,0.0,retained
+RJF,Financials,0.0,retained
+RDDT,Communication Services,0.8039800995024876,excluded_short_history
+O,Real Estate,0.0,retained
+REG,Real Estate,0.0,retained
+REGN,Health Care,0.0,retained
+RF,Financials,0.0,retained
+RSG,Industrials,0.0,retained
+RMD,Health Care,0.0,retained
+RVTY,Health Care,0.0,retained
+HOOD,Financials,0.14228855721393036,excluded_short_history
+ROK,Industrials,0.0,retained
+ROL,Industrials,0.0,retained
+ROP,Information Technology,0.0,retained
+ROST,Consumer Discretionary,0.0,retained
+RCL,Consumer Discretionary,0.0,retained
+RTX,Industrials,0.0,retained
+SPGI,Financials,0.0,retained
+CRM,Information Technology,0.0,retained
+SBAC,Real Estate,0.0,retained
+SLB,Energy,0.0,retained
+STX,Information Technology,0.0,retained
+SRE,Utilities,0.0,retained
+NOW,Information Technology,0.0,retained
+SHW,Materials,0.0,retained
+SPG,Real Estate,0.0,retained
+SKYD,Communication Services,0.0,retained
+SWKS,Information Technology,0.0,retained
+SJM,Consumer Staples,0.0,retained
+SW,Materials,0.0,excluded_volume_errors
+SNA,Industrials,0.0,retained
+SOLV,Health Care,0.8069651741293532,excluded_short_history
+SO,Utilities,0.0,retained
+LUV,Industrials,0.0,retained
+SWK,Industrials,0.0,retained
+SBUX,Consumer Discretionary,0.0,retained
+STT,Financials,0.0,retained
+STLD,Materials,0.0,retained
+STE,Health Care,0.0,retained
+SYK,Health Care,0.0,retained
+SMCI,Information Technology,0.0,retained
+SYF,Financials,0.0,retained
+SNPS,Information Technology,0.0,retained
+SYY,Consumer Staples,0.0,retained
+TMUS,Communication Services,0.0,retained
+TROW,Financials,0.0,retained
+TTWO,Communication Services,0.0,retained
+TPR,Consumer Discretionary,0.0,retained
+TRGP,Energy,0.0,retained
+TGT,Consumer Staples,0.0,retained
+TEL,Information Technology,0.0,retained
+TDY,Information Technology,0.0,retained
+TER,Information Technology,0.0,retained
+TSLA,Consumer Discretionary,0.0,retained
+TXN,Information Technology,0.0,retained
+TPL,Energy,0.0,retained
+TXT,Industrials,0.0,retained
+TMO,Health Care,0.0,retained
+TJX,Consumer Discretionary,0.0,retained
+TKO,Communication Services,0.0,retained
+TSCO,Consumer Discretionary,0.0,retained
+TT,Industrials,0.0,retained
+TDG,Industrials,0.0,retained
+TRV,Financials,0.0,retained
+TRMB,Information Technology,0.0,retained
+TFC,Financials,0.0,retained
+TWLO,Information Technology,0.0,retained
+TYL,Information Technology,0.0,retained
+TSN,Consumer Staples,0.0,retained
+USB,Financials,0.0,retained
+UBER,Industrials,0.0,retained
+UDR,Real Estate,0.0,retained
+ULTA,Consumer Discretionary,0.0,retained
+UNP,Industrials,0.0,retained
+UAL,Industrials,0.0,retained
+UPS,Industrials,0.0,retained
+URI,Industrials,0.0,retained
+UNH,Health Care,0.0,retained
+UHS,Health Care,0.0,retained
+VLO,Energy,0.0,retained
+VEEV,Health Care,0.0,retained
+VTR,Real Estate,0.0,retained
+VLTO,Industrials,0.6885572139303483,excluded_short_history
+VRSN,Information Technology,0.0,retained
+VRSK,Industrials,0.0,retained
+VZ,Communication Services,0.0,retained
+VRTX,Health Care,0.0,retained
+VRT,Industrials,0.0,retained
+VTRS,Health Care,0.0,retained
+VICI,Real Estate,0.0,retained
+V,Financials,0.0,retained
+VST,Utilities,0.0,retained
+VMRK,Real Estate,0.0,retained
+VMC,Materials,0.0,retained
+WRB,Financials,0.0,retained
+GWW,Industrials,0.0,retained
+WAB,Industrials,0.0,retained
+WMT,Consumer Staples,0.0,retained
+DIS,Communication Services,0.0,retained
+WM,Industrials,0.0,retained
+WAT,Health Care,0.0,retained
+WEC,Utilities,0.0,retained
+WFC,Financials,0.0,retained
+WELL,Real Estate,0.0,retained
+WST,Health Care,0.0,retained
+WDC,Information Technology,0.0,retained
+WY,Real Estate,0.0,retained
+WSM,Consumer Discretionary,0.0,retained
+WMB,Energy,0.0,retained
+WTW,Financials,0.0,retained
+WDAY,Information Technology,0.0,retained
+WYNN,Consumer Discretionary,0.0,retained
+XEL,Utilities,0.0,retained
+XYL,Industrials,0.0,retained
+YUM,Consumer Discretionary,0.0,retained
+ZBRA,Information Technology,0.0,retained
+ZBH,Health Care,0.0,retained
+ZTS,Health Care,0.0,retained
